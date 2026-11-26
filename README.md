@@ -8,9 +8,6 @@
   <a href="https://linkedin.com/in/armando-rodríguez26" target="_blank">
     <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="armando-rodríguez26" height="30" width="40" />
   </a>
-  <a href="https://instagram.com/armand0._.rdz" target="_blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="armand0._.rdz" height="30" width="40" />
-  </a>
 </p>
 
 ---
