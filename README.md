@@ -17,7 +17,7 @@
 ```java
 public class Armando {
     String currentWork = "Mastering LeetCode, doing projects and honing all my skills";
-    String currentlyLearning = "Machine learning, distributed Systems, AWS, backend frameworks and many more";
+    String currentlyLearning = "Machine learning, distributed Systems system design and many more";
     String openToCollaboration = "Open source repos or any types of projects";
     String funFact = "I will always be proud of where I'm from";
 }
