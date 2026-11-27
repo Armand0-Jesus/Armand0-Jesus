@@ -1,3 +1,4 @@
+
 <!-- Profile README -->
 
 <h1 align="center">⚡ Armando Rodríguez</h1>
@@ -41,6 +42,9 @@ public class Armando {
   </a>
   <a href="https://www.python.org" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=python" alt="python" width="45" height="45"/>
+  </a>
+  <a href="https://go.dev/" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=go" alt="go" width="45" height="45"/>
   </a>
 </p>
 
@@ -95,11 +99,17 @@ public class Armando {
 ### AI/ML
 
 <p align="left">
+  <a href="https://numpy.org/" target="_blank" rel="noreferrer">
+    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="numpy" width="45" height="45"/>
+  </a>
   <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer">
     <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" alt="pandas" width="45" height="45"/>
   </a>
   <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer">
     <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="45" height="45"/>
+  </a>
+  <a href="https://pytorch.org/" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=pytorch" alt="pytorch" width="45" height="45"/>
   </a>
 </p>
 
@@ -111,6 +121,12 @@ public class Armando {
   </a>
   <a href="https://www.docker.com/" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=docker" alt="docker" width="45" height="45"/>
+  </a>
+  <a href="https://kubernetes.io/" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=kubernetes" alt="kubernetes" width="45" height="45"/>
+  </a>
+  <a href="https://github.com/features/actions" target="_blank" rel="noreferrer">
+    <img src="https://skillicons.dev/icons?i=githubactions" alt="githubactions" width="45" height="45"/>
   </a>
   <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer">
     <img src="https://skillicons.dev/icons?i=bash" alt="bash" width="45" height="45"/>
@@ -164,4 +180,3 @@ public class Armando {
     <td><b>10%</b></td>
   </tr>
 </table>
-
